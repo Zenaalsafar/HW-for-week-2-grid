@@ -1,0 +1,50 @@
+body {
+  margin: 0%;
+  padding: 0%;
+  display: grid;
+  grid-template-areas:
+    "nav header header header"
+    "nav article article aside"
+    "nav article article aside"
+    "nav footer footer footer";
+}
+
+header {
+  background-color: aquamarine;
+  min-height: 20vh;
+  grid-area: header;
+}
+
+footer {
+  background-color: aquamarine;
+  min-height: 20vh;
+  grid-area: footer;
+}
+
+Article {
+  background-color: beige;
+  min-height: 60vh;
+  grid-area: article;
+}
+
+aside {
+  background-color: bisque;
+  min-height: 60vh;
+  grid-area: aside;
+}
+
+nav {
+  background-color: rgb(165, 143, 224);
+  min-height: 100vh;
+  grid-area: nav;
+}
+
+@media screen and (max-width: 780px) {
+  body {
+    grid-template-areas:
+      "nav header header header"
+      "nav article article article"
+      "nav aside aside aside"
+      "nav footer footer footer";
+  }
+}
